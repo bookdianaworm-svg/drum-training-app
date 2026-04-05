@@ -17,7 +17,26 @@ A React-based drum training app that deploys to both web and mobile (iOS/Android
 ```
 src/              React components
 data/             Local SQLite databases (vectors.db, app.db)
-capacitor.config.ts  Capacitor configuration
+.drum-notify-helper.sh  Shell helper for terminal notifications
+.drum-icon.png          Drum emoji icon for notifications
+```
+
+## Terminal Notifications
+
+Source the helper to enable the `drum` alias:
+```bash
+source ~/Projects/drum-training-app/.drum-notify-helper.sh
+```
+
+Usage:
+```bash
+drum "Build complete!"           # send notification
+tmux setenv TMUX_SESSION_NAME drum  # set session name for notification title
+```
+
+For tmux auto-prefix, add to `~/.tmux.conf`:
+```bash
+set-environment -g TMUX_SESSION_NAME "drum"
 ```
 
 ## Agent Memory

@@ -35,3 +35,7 @@ coverage/
 # Database
 data/*.db
 data/*.db-journal
+
+# Project assets
+.drum-icon.png
+.drum-sound.aiff
