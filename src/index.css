@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+  min-height: 100vh;
+}
+
+@keyframes pulse-ring {
+  0% {
+    opacity: 0;
+    stroke-width: 3;
+  }
+  50% {
+    opacity: 1;
+    stroke-width: 3;
+  }
+  100% {
+    opacity: 0;
+    stroke-width: 3;
+  }
+}
